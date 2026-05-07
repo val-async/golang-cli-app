@@ -1,0 +1,11 @@
+todo.db
+main
+
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+.vscode/
